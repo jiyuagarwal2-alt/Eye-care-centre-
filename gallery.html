@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery & Showcase | Eye Care Centre Jaipur</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="material-symbols-outlined">visibility</span>
+        <span>Eye Care Centre</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="doctors.html" class="nav-link">Doctors</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="treatments.html" class="nav-link">Treatments</a></li>
+        <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+        <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="flex items-center gap-4">
+        <a href="appointment.html" class="btn btn-primary btn-pill">Book Appointment</a>
+        <button id="mobile-toggle-btn" class="mobile-toggle" aria-label="Toggle Navigation">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+      <a href="about.html" class="mobile-nav-link">About Us</a>
+      <a href="doctors.html" class="mobile-nav-link">Our Doctors</a>
+      <a href="services.html" class="mobile-nav-link">Services</a>
+      <a href="treatments.html" class="mobile-nav-link">Treatments</a>
+      <a href="facilities.html" class="mobile-nav-link">Facilities</a>
+      <a href="gallery.html" class="mobile-nav-link active">Gallery</a>
+      <a href="faq.html" class="mobile-nav-link">FAQ</a>
+      <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+      <a href="appointment.html" class="btn btn-primary btn-pill" style="margin-top: 16px; width: 100%; text-align: center;">Book Appointment</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-padding text-center" style="background-color: var(--surface-container-low);">
+      <div class="container">
+        <h1 class="hero-display mb-4">Clinic & Infrastructure Gallery</h1>
+        <p class="body-large text-muted" style="max-width: 600px; margin: 0 auto;">Explore our high-tech surgical suites, diagnostic labs, reception area, and patient lounges.</p>
+      </div>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section style="padding: 24px 0; background-color: #ffffff; border-bottom: 1px solid var(--outline-variant);">
+      <div class="container flex justify-center gap-4 flex-wrap">
+        <button class="btn btn-primary btn-pill gallery-filter-btn" data-category="all">All Photos</button>
+        <button class="btn btn-outline btn-pill gallery-filter-btn" data-category="operation">Operation Theaters</button>
+        <button class="btn btn-outline btn-pill gallery-filter-btn" data-category="diagnostics">Diagnostics & Labs</button>
+        <button class="btn btn-outline btn-pill gallery-filter-btn" data-category="clinic">Clinic & Lounge</button>
+      </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="gallery-grid">
+          <div class="gallery-card" data-category="clinic">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlJyIk4-xGy6DGHcTYwZQAWatCumnbjTwevXMN-fU_Txg-RhVI1o_3r103VTBXmy8l9rJhM0kyv64O6bXtwPaXuttYC5Z71EXnuaOos36Jw9w8Q6yj9H-__i4mNM-Tso_4XQIyvWkUEBtbHJu5L4ThPAe6knp_sjI7P2lbqWXeTwYz5AhlajLSSpaDu1n5XfvwKd5fLw-KWzvihFDFDkNlBSGu1Ozi6Zxuw-yejXWu1Lhbhbyy5ukN" alt="Main Reception Lounge" data-lightbox>
+            <div class="gallery-overlay"><p>Main Reception Lounge</p></div>
+          </div>
+          <div class="gallery-card" data-category="operation">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyoJS7dInM2kKMmU-5Fle-FUjM3qproBe6GulFeA7SrDBtnhMqPutyoDAvK7ZKsSuxY_HgVEfBUs9CYFHce5hvGjMSHB16PkXjvK9Udkk2fxiZKjWIcrPzKuJPzwSGQz8KBwCuoKy6C2Trdhb0afZjzcDLmn5zHhWkhYSWAec7_1THPq8c7yh6CmZa4OvAMIR9zAPyl-aoX9UJMrmirkobrAfhRNooQwn7pjinygE1yu9TfSB9sEqY" alt="Sterile Laser Operation Theater" data-lightbox>
+            <div class="gallery-overlay"><p>Sterile Laser Operation Theater</p></div>
+          </div>
+          <div class="gallery-card" data-category="diagnostics">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsBKMNHso08JeUd19_TI_0ibF8dZCWs4AuiEm2ZILDfylj1B3Ro-F4dovosGQKAr-6xkJMa-xXc8A1SHGDzjsGjCHtBGHwnZ0niT6dBpwW3HOMttMHncX1xG2Go-J79OdaRyoIIU9358oC6-5T0g-abGEcxWr79_o_KXVL5tTxky9G_XfYVY4_Wij6oIdeE1mGzguQcZm-v58LJUZRspBsv402wuUJJj-1T-RBg0GG3vypgt94c2To" alt="Retinal Scanning Suite" data-lightbox>
+            <div class="gallery-overlay"><p>Retinal Scanning Suite</p></div>
+          </div>
+          <div class="gallery-card" data-category="operation">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtQmyZntNAyfLw0Jt1inBhnkToT1XHwq2f-tc7R_CFpVg5gCbXEa7WBdteQve6I9oUe_ApQ3s5hAtIoog80yXnsFG7_EZpYKtyINLg6jP0x7CKYXpnL8CpgK3XjBWO7HYHLu3gi3O52xKOngJ2ymwxdixWIrkBiFkqhLIuJ_LqNFPOxD6oO2XxT-zJ9JEdeGLD_EguKUckInjcEttektBVSS5SjVWD8oYtoVjylsee7G80GG4R_T72" alt="Phacoemulsification Surgery OT" data-lightbox>
+            <div class="gallery-overlay"><p>Phacoemulsification Surgery OT</p></div>
+          </div>
+          <div class="gallery-card" data-category="diagnostics">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJd8YF8b95Zit1Y0WHrHXKQd_dafm74KCcx4_9jo-Lj-ukr6Ca_YTbg7Hpr2YXEHt-zFiq_sEV4sXhVD0AOL4-XNU4ykChmk79YTZdd7SXvAj2_NaOvYfJaSPY5S41qGNV8bYJ7Tp2w5l9_-w8vA1jpOqlKcjOMS28QvGeXzNGNMmLlmzUNA1QQYWkA-3DCNvtO3mluCnL3X1khunkblxlq2W8ecn68v5OlIuyu2cFn6JBW6TrDHfu" alt="Consultation Suite" data-lightbox>
+            <div class="gallery-overlay"><p>Consultation Suite</p></div>
+          </div>
+          <div class="gallery-card" data-category="clinic">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvvi_b_ljnH3vGcGbWM2W4rRnLCUQafs5EbVJhXJ-rbiDRS3ODW0ECilwSJctHy2JMBLuYDBTGt709tQtFfodV9uELGQz8XOHAhxi3_B6kqmSyO10ACXs0xiivatkr6BpfEngR_TkbGg2wsMqzuS7V7hILOagm0hOSYPXI8cQE4JOqvu0w4meuVog8W7fbt6BUCuHaN108SG8huDdm2YE4L4ROKmiyBSGwEo3k5kPh-6k5OBYTO_cq" alt="Patient Waiting Area" data-lightbox>
+            <div class="gallery-overlay"><p>Patient Waiting Area</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="color: #ffffff;">
+            <span class="material-symbols-outlined">visibility</span>
+            <span>Eye Care Centre</span>
+          </div>
+          <p class="body-small" style="opacity: 0.8;">Leading eye care hospital providing comprehensive ophthalmology services with state-of-the-art diagnostic and surgical facilities.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links body-small">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="doctors.html">Our Doctors</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="treatments.html">Treatments</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Explore</h4>
+          <ul class="footer-links body-small">
+            <li><a href="facilities.html">Facilities</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact Info</h4>
+          <p class="body-small" style="margin-bottom: 12px;">Opposite SKIT, Jagatpura, Jaipur, RJ 302017</p>
+          <p class="body-small" style="margin-bottom: 8px;"><a href="tel:+919256760889" style="color: #ffffff;">+91 92567 60889</a></p>
+          <p class="body-small"><a href="mailto:jaipureyecare@gmail.com" style="color: #ffffff;">jaipureyecare@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Eye Care Centre Jaipur. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="assets/js/navigation.js"></script>
+  <script type="module" src="assets/js/script.js"></script>
+</body>
+</html>
